@@ -1,5 +1,11 @@
 # @backstage-community/plugin-scaffolder-backend-module-servicenow
 
+## 2.17.0
+
+### Minor Changes
+
+- 69a21f0: Backstage version bump to v1.53.0
+
 ## 2.16.1
 
 ### Patch Changes
